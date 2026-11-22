@@ -1,27 +1,27 @@
 class Solution {
     public boolean checkString(String s)
     {
-        // char arr[] = s.toCharArray();
-        // int i = 0;
-        // while(arr[i]!='b' && i<arr.length)
-        // {
-        //     i++;
-        // }
-        // for(int j=i;j<arr.length;j++)
-        // {
-        //     if(arr[j]=='a')
-        //     {
-        //         return false;
-        //     }
-        // }
-        // return true;
-        if(s.contains("ba"))
+        char arr[] = s.toCharArray();
+        int i = 0;
+        while(i<arr.length && arr[i]!='b')
         {
-            return false;
+            i++;
         }
-        else
+        for(int j=i;j<arr.length;j++)
         {
-            return true;
+            if(arr[j]=='a')
+            {
+                return false;
+            }
         }
+        return true;
+        // if(s.contains("ba"))
+        // {
+        //     return false;
+        // }
+        // else
+        // {
+        //     return true;
+        // }
     }
 }
