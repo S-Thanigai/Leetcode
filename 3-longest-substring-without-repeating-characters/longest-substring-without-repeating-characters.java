@@ -6,9 +6,9 @@ class Solution {
         int ml = 0;
         for(int r=0;r<s.length();r++)
         {
-            char c = s.charAt(r);
-            arr[c]++;
-            while(arr[c] > 1)
+            char ch = s.charAt(r);
+            arr[ch]++;
+            while(arr[ch] > 1)
             {
                 arr[s.charAt(l)]--;
                 l++;
